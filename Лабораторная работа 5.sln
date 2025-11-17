@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Задание 1", "Задание 1\Задание 1.csproj", "{AC6BA7AB-2C54-4490-98EB-EDD1B58A1A16}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Задание 2", "Задание 2\Задание 2.csproj", "{DD420FC5-7C47-4A4B-9D5C-9BAD8A463FC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Задание 3", "Задание 3\Задание 3.csproj", "{342ED517-3E28-490A-81CB-FD67759331D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC6BA7AB-2C54-4490-98EB-EDD1B58A1A16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC6BA7AB-2C54-4490-98EB-EDD1B58A1A16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC6BA7AB-2C54-4490-98EB-EDD1B58A1A16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC6BA7AB-2C54-4490-98EB-EDD1B58A1A16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD420FC5-7C47-4A4B-9D5C-9BAD8A463FC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD420FC5-7C47-4A4B-9D5C-9BAD8A463FC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD420FC5-7C47-4A4B-9D5C-9BAD8A463FC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD420FC5-7C47-4A4B-9D5C-9BAD8A463FC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{342ED517-3E28-490A-81CB-FD67759331D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{342ED517-3E28-490A-81CB-FD67759331D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{342ED517-3E28-490A-81CB-FD67759331D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{342ED517-3E28-490A-81CB-FD67759331D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {597C3E38-E9EB-49CE-98F9-0D2400F60C4D}
+	EndGlobalSection
+EndGlobal
