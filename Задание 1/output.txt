@@ -1,0 +1,499 @@
+ABST: Response status code does not indicate success: 404 (Not Found).
+AAWW: Response status code does not indicate success: 404 (Not Found).
+ABIO: Response status code does not indicate success: 404 (Not Found).
+AATC: 7,621919214876035
+AAOI: 24,366605220883542
+AADI: 2,5368755
+AACG: 1,1123941767068275
+AACIW: 0,5650294520547946
+AAPL: 225,0382959839357
+AAME: 1,973928024193548
+ABMD: Response status code does not indicate success: 404 (Not Found).
+ABCM: Response status code does not indicate success: 404 (Not Found).
+ACABU: 10,767
+ACAH: Response status code does not indicate success: 404 (Not Found).
+ABSI: 3,197346987951808
+AACI: 10,236003846153846
+ABTX: Response status code does not indicate success: 404 (Not Found).
+ACBA: Response status code does not indicate success: 404 (Not Found).
+ACEV: Response status code does not indicate success: 404 (Not Found).
+ACBAW: Response status code does not indicate success: 404 (Not Found).
+ABOS: 1,558332730923695
+ABEO: 5,866348995983936
+ABCB: 65,06742248995982
+AAON: 98,32118995983934
+ACBAU: Response status code does not indicate success: 404 (Not Found).
+ABNB: 130,55797128514058
+ACCD: 5,333880701754388
+ABUS: 3,5293435742971884
+ACBI: Response status code does not indicate success: 404 (Not Found).
+AAL: 13,107891164658636
+ACAXU: Response status code does not indicate success: 404 (Not Found).
+ACEVW: Response status code does not indicate success: 404 (Not Found).
+ACET: 0,8401797188755025
+ACEVU: Response status code does not indicate success: 404 (Not Found).
+ACGLN: 18,012698594377504
+ACGL: 92,6080210843374
+ACER: Response status code does not indicate success: 404 (Not Found).
+ABCL: 3,332037550200803
+ABGI: Response status code does not indicate success: 404 (Not Found).
+ACHC: 30,50002228915662
+ACB: 4,863509638554216
+ACAD: 19,51957269076305
+ABVC: 1,558216867469879
+ACGLO: 21,437263855421683
+ACHV: 3,222787148594377
+ACKIT: Response status code does not indicate success: 404 (Not Found).
+ACHL: 1,1682426470588236
+ACOR: Response status code does not indicate success: 404 (Not Found).
+ACRX: Response status code does not indicate success: 404 (Not Found).
+ACTD: Response status code does not indicate success: 404 (Not Found).
+ACQRW: Response status code does not indicate success: 404 (Not Found).
+ACST: 3,3435
+ACKIW: Response status code does not indicate success: 404 (Not Found).
+ACTDW: Response status code does not indicate success: 404 (Not Found).
+ACQR: Response status code does not indicate success: 404 (Not Found).
+ACQRU: Response status code does not indicate success: 404 (Not Found).
+ADAL: Response status code does not indicate success: 404 (Not Found).
+ACIW: 50,67194096385542
+ACIU: 2,418164658634537
+ACKIU: Response status code does not indicate success: 404 (Not Found).
+ACLS: 70,42907248995984
+ACTDU: Response status code does not indicate success: 404 (Not Found).
+ACMR: 24,413833132530137
+ADALU: Response status code does not indicate success: 404 (Not Found).
+ADER: Response status code does not indicate success: 404 (Not Found).
+ADES: Response status code does not indicate success: 404 (Not Found).
+ADAG: 1,9960616465863459
+ADBE: 407,855226506024
+ADERW: Response status code does not indicate success: 404 (Not Found).
+ACXP: 12,490670481927717
+ADGI: Response status code does not indicate success: 404 (Not Found).
+ACT: 35,17059779116466
+ACNB: 42,71960622489959
+ACTG: 3,820883734939758
+ADMP: Response status code does not indicate success: 404 (Not Found).
+ADERU: Response status code does not indicate success: 404 (Not Found).
+ADOC: Response status code does not indicate success: 404 (Not Found).
+ADOCR: Response status code does not indicate success: 404 (Not Found).
+ADNWW: 0,010452208835341356
+ADI: 222,11742168674706
+ADMA: 18,193972489959833
+ADN: 3,794452811244982
+ADOCW: Response status code does not indicate success: 404 (Not Found).
+ADAP: 0,3717367469879518
+ACRS: 1,9824666666666653
+ACVA: 16,192172489959844
+ADIL: 0,680589357429719
+ADP: 301,1956736947791
+ADSEW: 2,3861980519480532
+ADSE: 12,815526907630524
+ADSK: 294,03805742971883
+AEAC: Response status code does not indicate success: 404 (Not Found).
+ADTH: Response status code does not indicate success: 404 (Not Found).
+AEACU: Response status code does not indicate success: 404 (Not Found).
+ADXN: 8,435327168949772
+AEAE: 11,4689375
+ADVM: 4,101854216867471
+ADUS: 113,68931546184734
+ADV: 2,0569461847389543
+ADPT: 9,22626827309237
+AEHR: 14,751816867469877
+AEMD: 28,10029819277107
+AEPPL: Response status code does not indicate success: 404 (Not Found).
+AEPPZ: Response status code does not indicate success: 404 (Not Found).
+AEIS: 126,1171791164659
+ADTN: 8,852676104417668
+AEHL: 5,156029518072287
+AEI: 1,293897791164658
+AGBAW: Response status code does not indicate success: 404 (Not Found).
+AFINO: Response status code does not indicate success: 404 (Not Found).
+AGGRU: Response status code does not indicate success: 404 (Not Found).
+AGFS: Response status code does not indicate success: 404 (Not Found).
+AFIN: Response status code does not indicate success: 404 (Not Found).
+AEZS: Response status code does not indicate success: 404 (Not Found).
+AGBAR: Response status code does not indicate success: 404 (Not Found).
+AFAC: Response status code does not indicate success: 404 (Not Found).
+AESE: Response status code does not indicate success: 404 (Not Found).
+AGGR: Response status code does not indicate success: 404 (Not Found).
+AGIL: Response status code does not indicate success: 404 (Not Found).
+AFIB: 0,039932142857142874
+AEY: Response status code does not indicate success: 404 (Not Found).
+AGFY: 23,5681927230047
+AEHAU: Response status code does not indicate success: 404 (Not Found).
+AEP: 103,80959979919687
+AFBI: 19,227454674796753
+AGMH: 27,14739879518072
+AFCG: 6,421646987951806
+AFYA: 16,587976706827313
+AEYE: 15,109975702811244
+ADTX: 26,323068473895592
+AFRM: 62,53797811244979
+AGEN: 3,755226104417672
+ADTHW: Response status code does not indicate success: 404 (Not Found).
+AERC: Response status code does not indicate success: 404 (Not Found).
+AGRIW: Response status code does not indicate success: 404 (Not Found).
+AFINP: Response status code does not indicate success: 404 (Not Found).
+AGTC: Response status code does not indicate success: 404 (Not Found).
+AHPAU: Response status code does not indicate success: 404 (Not Found).
+AIH: Response status code does not indicate success: 404 (Not Found).
+AGGRW: Response status code does not indicate success: 404 (Not Found).
+AGNCP: 24,96434016064257
+AERI: Response status code does not indicate success: 404 (Not Found).
+AGNC: 9,570981726907629
+AGIO: 37,03090682730924
+AGILW: Response status code does not indicate success: 404 (Not Found).
+AIKI: Response status code does not indicate success: 404 (Not Found).
+AGNCO: 25,380455020080312
+AGYS: 103,58674839357434
+AIHS: 6,838809677419354
+AGNCN: 25,67403493975904
+AINV: Response status code does not indicate success: 404 (Not Found).
+AHPI: Response status code does not indicate success: 404 (Not Found).
+AGRI: 15,587322489959849
+AFMD: 1,5160167832167828
+AHI: Response status code does not indicate success: 404 (Not Found).
+AGNCM: 24,99040783132531
+AHCO: 9,485044176706827
+AFACW: Response status code does not indicate success: 404 (Not Found).
+AGLE: Response status code does not indicate success: 404 (Not Found).
+AGRX: Response status code does not indicate success: 404 (Not Found).
+AFAQ: Response status code does not indicate success: 404 (Not Found).
+AHG: 1,3877733870967743
+AHPA: Response status code does not indicate success: 404 (Not Found).
+AIMC: Response status code does not indicate success: 404 (Not Found).
+AIRT: 19,846560952380948
+AIP: 8,98990562248996
+AIRTP: 17,62539292035399
+AIRG: 5,543434136546185
+AIRS: 5,274438955823295
+AKICW: Response status code does not indicate success: 404 (Not Found).
+AKBA: 2,5550755020080325
+AKAM: 84,06700060240959
+AKRO: 42,88030983935744
+ALACW: Response status code does not indicate success: 404 (Not Found).
+AKU: Response status code does not indicate success: 404 (Not Found).
+ALBO: Response status code does not indicate success: 404 (Not Found).
+ALJJ: Response status code does not indicate success: 404 (Not Found).
+AKTS: 0,0735525
+ALORW: Response status code does not indicate success: 404 (Not Found).
+ALOR: Response status code does not indicate success: 404 (Not Found).
+ALIM: Response status code does not indicate success: 404 (Not Found).
+ALDX: 4,707640160642571
+ALNA: Response status code does not indicate success: 404 (Not Found).
+ALACR: Response status code does not indicate success: 404 (Not Found).
+ALPA: Response status code does not indicate success: 404 (Not Found).
+AKUS: Response status code does not indicate success: 404 (Not Found).
+ALKT: 29,998066867469877
+ALGS: 14,178055622489957
+ALLT: 7,080020883534134
+ALF: 10,332755529953918
+ALPN: Response status code does not indicate success: 404 (Not Found).
+ALTU: Response status code does not indicate success: 404 (Not Found).
+AKYA: 1,9254497142857132
+ALLK: 0,6746767857142859
+ALNY: 311,85233313253025
+ALEC: 2,132585542168676
+ALRM: 57,59144518072288
+ALHC: 14,693528514056226
+ALGT: 65,6824285140562
+ALGN: 182,68615240963857
+ALKS: 29,952655823293185
+ALOT: 11,092753212851406
+ALRN: 2,80842
+ALSA: 11,893139999999999
+ALGM: 26,320279718875497
+ALTUW: Response status code does not indicate success: 404 (Not Found).
+ALTUU: Response status code does not indicate success: 404 (Not Found).
+ALLO: 1,650614457831325
+ALR: Response status code does not indicate success: 404 (Not Found).
+AMAL: 31,206255220883534
+ALACU: Response status code does not indicate success: 404 (Not Found).
+ALLR: 1,1439457831325297
+ALFIW: Response status code does not indicate success: 404 (Not Found).
+ALSAU: 11,852500000000001
+AKIC: Response status code does not indicate success: 404 (Not Found).
+ALAC: Response status code does not indicate success: 404 (Not Found).
+AMCIW: Response status code does not indicate success: 404 (Not Found).
+AMAT: 173,6055287148595
+AKTX: 1,22127670682731
+ALXO: 1,0409710843373492
+ALRS: 20,94060542168674
+ALTR: 108,44796904761904
+AMCI: Response status code does not indicate success: 404 (Not Found).
+ALTM: 5,46374065934066
+ALPP: 0,003939451476793224
+ALZN: 6,670119879518074
+ALTO: 1,2686901606425705
+ALT: 5,683305421686746
+ALCO: 30,267181325301184
+AMEH: Response status code does not indicate success: 404 (Not Found).
+AMED: 93,45105221674878
+ALVR: 11,9564315
+AMBA: 65,97194457831324
+AMD: 134,50892550200805
+ALYA: Response status code does not indicate success: 404 (Not Found).
+AMOT: Response status code does not indicate success: 404 (Not Found).
+AMRS: Response status code does not indicate success: 404 (Not Found).
+AMPH: 30,837692771084342
+AMCX: 7,590285742971895
+AMLX: 6,260510441767069
+AMNB: Response status code does not indicate success: 404 (Not Found).
+AMPG: 2,359154016064256
+AMKR: 23,196991767068273
+AMAO: Response status code does not indicate success: 404 (Not Found).
+AMPGW: 0,46653164251207735
+AMGN: 289,5619925702812
+AMRN: 12,450140160642569
+AMTI: Response status code does not indicate success: 404 (Not Found).
+AMPL: 11,201284738955824
+AMYT: Response status code does not indicate success: 404 (Not Found).
+ANAT: Response status code does not indicate success: 404 (Not Found).
+AMSF: 48,76117008032129
+AMRK: 25,970750401606427
+AMTX: 2,424831325301204
+AMTB: 20,629807228915666
+AMZN: 213,324073493976
+AMSWA: Response status code does not indicate success: 404 (Not Found).
+AMAOU: Response status code does not indicate success: 404 (Not Found).
+AMST: 2,946270281124497
+ANPC: Response status code does not indicate success: 404 (Not Found).
+AMSC: 33,99811787148594
+AMWD: 68,59290983935742
+ANAB: 21,13450843373494
+ANGO: 9,603057630522088
+ANZU: Response status code does not indicate success: 404 (Not Found).
+ANIP: 67,89503212851403
+ANEB: 1,6997172690763054
+ANSS: 335,66911868131854
+ANTE: 1,0686601321585902
+ANDE: 40,683639959839354
+ANGN: Response status code does not indicate success: 404 (Not Found).
+APEN: Response status code does not indicate success: 404 (Not Found).
+APXIW: 0,057375
+APR: Response status code does not indicate success: 404 (Not Found).
+APTMU: Response status code does not indicate success: 404 (Not Found).
+ANIX: 3,0673516064257025
+APXI: 11,859821428571427
+APCX: 0,3586919678714859
+APP: 372,9253564257028
+APPN: 31,992861445783127
+APOG: 51,55722208835342
+APTO: 6,464873636363636
+APPH: Response status code does not indicate success: 404 (Not Found).
+APTX: Response status code does not indicate success: 404 (Not Found).
+APXIU: Response status code does not indicate success: 404 (Not Found).
+APDN: 61,45057970711295
+ANIK: 13,727572088353412
+ANNX: 3,2912202811244984
+APPHW: Response status code does not indicate success: 404 (Not Found).
+APCXW: 0,15079871794871802
+APEI: 25,79283634538153
+ANGI: 16,960459839357426
+APLS: 24,735553012048204
+APVO: 54,827151405622466
+API: 4,16056064257028
+ARAY: 1,7262903614457838
+AQMS: 14,138534538152609
+APYX: 1,667905220883533
+APWC: 1,6917923076923083
+AOUT: 11,649866265060236
+AQB: 0,9115761044176708
+APRE: 2,3918463855421694
+AQST: 3,8190283132530114
+APPS: 3,832366465863452
+ARCE: Response status code does not indicate success: 404 (Not Found).
+APLT: 1,5260279116465862
+ARGUU: Response status code does not indicate success: 404 (Not Found).
+APM: 1,2686532128514056
+ARCK: Response status code does not indicate success: 404 (Not Found).
+APAC: Response status code does not indicate success: 404 (Not Found).
+ARCC: 21,84738614457832
+ARIZW: Response status code does not indicate success: 404 (Not Found).
+AREC: 1,2432212851405622
+ARCKW: Response status code does not indicate success: 404 (Not Found).
+AOGOU: Response status code does not indicate success: 404 (Not Found).
+ARCB: 81,52785522088354
+ARAV: Response status code does not indicate success: 404 (Not Found).
+ARBEW: 0,2847329113924051
+ANZUW: Response status code does not indicate success: 404 (Not Found).
+ARGU: Response status code does not indicate success: 404 (Not Found).
+ANZUU: Response status code does not indicate success: 404 (Not Found).
+ARHS: 9,84934036144578
+ARBK: 0,5126317269076304
+ARBG: Response status code does not indicate success: 404 (Not Found).
+ARCT: 15,597691164658634
+ARGX: 629,6425064257028
+ARKO: 5,302015461847388
+ARBKL: 5,82437979591837
+ARKR: 9,993461814345986
+ARIZR: Response status code does not indicate success: 404 (Not Found).
+APPF: 239,16669698795192
+ARBE: 1,7500857429718872
+AOSL: 29,625419879518077
+AREB: 373,03888875501997
+ARKOW: 0,15210099009900996
+ARIZ: Response status code does not indicate success: 404 (Not Found).
+ARDX: 5,049901405622487
+APA: 20,835488353413652
+ARDS: 0,0003040372670807458
+ARLP: 26,046567469879516
+ARNA: Response status code does not indicate success: 404 (Not Found).
+AROW: 27,648272489959844
+ARTLW: Response status code does not indicate success: 404 (Not Found).
+ARRW: Response status code does not indicate success: 404 (Not Found).
+ARQQ: 25,35083232931727
+ARQQW: 1,3994252016129032
+ARTAU: Response status code does not indicate success: 404 (Not Found).
+ASLN: Response status code does not indicate success: 404 (Not Found).
+ARQT: 14,322086345381528
+ARVL: Response status code does not indicate success: 404 (Not Found).
+ASPCW: Response status code does not indicate success: 404 (Not Found).
+ATRC: Response status code does not indicate success: 429 (Too Many Requests).
+ARTE: Response status code does not indicate success: 404 (Not Found).
+ASPAU: Response status code does not indicate success: 404 (Not Found).
+ASPA: Response status code does not indicate success: 404 (Not Found).
+ATCX: Response status code does not indicate success: 404 (Not Found).
+ASAX: Response status code does not indicate success: 404 (Not Found).
+ASTR: Response status code does not indicate success: 404 (Not Found).
+ASMB: 16,711676104417666
+ASTL: 6,839683935742971
+ARRY: 6,757913654618474
+ATEX: 29,132891967871487
+ARYE: Response status code does not indicate success: 404 (Not Found).
+ATIF: 0,758045
+ASTE: 38,6365140562249
+ARWR: 19,803041967871472
+ASML: 749,1324945783138
+ASUR: 9,629917670682733
+ASTSW: Response status code does not indicate success: 404 (Not Found).
+ASYS: 5,412242570281123
+ASRT: 0,789464457831325
+ASO: 49,04683815261045
+ATAX: Response status code does not indicate success: 404 (Not Found).
+ATLCL: 24,23603487903226
+ASPCU: 10,202054672897196
+ARYD: Response status code does not indicate success: 404 (Not Found).
+ATAI: 2,4772935742971884
+ASPC: 10,161879611650484
+ARTAW: Response status code does not indicate success: 404 (Not Found).
+ATER: 1,8455831325301204
+ATHA: 4,194455220883535
+ARTNA: 33,045032329317245
+ARTW: 2,123628313253012
+ATHE: 3,7134432098765435
+ASPS: 6,8803618473895565
+ASAXW: Response status code does not indicate success: 404 (Not Found).
+ASPU: 0,10725306603773578
+ATCOL: 25,02599967948719
+ASTC: 6,1143461382113795
+ASLE: 6,859840160642569
+ASTLW: 0,763695267489712
+ATHX: Response status code does not indicate success: 404 (Not Found).
+ARTA: Response status code does not indicate success: 404 (Not Found).
+ATRI: Response status code does not indicate success: 404 (Not Found).
+ATNI: 17,54433674698796
+ARVN: 12,825690361445782
+ATRA: 9,926407429718875
+ATLO: 18,08666024096385
+ASND: 160,14682208835336
+ATEC: 11,501953413654622
+ATSG: 21,758297008546997
+ATNFW: 0,015332412060301503
+ATRO: 27,16942108433734
+ATLC: 54,7875088353414
+ATLCP: 23,188101405622476
+ASTS: 35,065288955823284
+ATOM: 5,8235419678714875
+ATNX: Response status code does not indicate success: 404 (Not Found).
+ATNF: 1,8369727941176466
+ASRV: 2,7590355421686734
+ATRS: Response status code does not indicate success: 404 (Not Found).
+ATVC: Response status code does not indicate success: 404 (Not Found).
+ATOS: 0,9148931726907631
+ARTL: 7,393519076305218
+ATVI: Response status code does not indicate success: 404 (Not Found).
+AUB: 34,409176305220896
+ATXS: 7,221611847389557
+AUDC: 9,717841967871493
+AUBAP: Response status code does not indicate success: 404 (Not Found).
+AUPH: 9,061826907630518
+AUR: 6,364556827309242
+AURCU: Response status code does not indicate success: 404 (Not Found).
+AUGX: Response status code does not indicate success: 404 (Not Found).
+ATY: Response status code does not indicate success: 404 (Not Found).
+ATVCW: Response status code does not indicate success: 404 (Not Found).
+AUVI: 9,999999999999996E-05
+AUVIP: 0,00017000000000000004
+AVAC: Response status code does not indicate success: 404 (Not Found).
+AUTL: 2,1248652610441763
+AUTO: Response status code does not indicate success: 404 (Not Found).
+ATSPT: Response status code does not indicate success: 404 (Not Found).
+AURC: Response status code does not indicate success: 404 (Not Found).
+AUUD: 5,537645783132528
+AVCTW: Response status code does not indicate success: 404 (Not Found).
+AVAH: 5,568138554216868
+AUROW: 1,107182530120482
+AUID: 5,335733534136546
+ATXI: 0,9550288381742744
+AVAV: 204,53497008032133
+AVDL: 10,714459036144573
+AVCO: Response status code does not indicate success: 404 (Not Found).
+AVCT: Response status code does not indicate success: 404 (Not Found).
+AURA: 7,173657028112455
+AVGO: 239,89657710843366
+AVID: Response status code does not indicate success: 404 (Not Found).
+AVGR: 0,7226449367088608
+AXLA: Response status code does not indicate success: 404 (Not Found).
+AVRO: Response status code does not indicate success: 404 (Not Found).
+AVHI: Response status code does not indicate success: 404 (Not Found).
+AWH: 0,4968090909090908
+AVEO: Response status code does not indicate success: 404 (Not Found).
+AUBN: 22,953429017857133
+AVTX: 8,165324297188754
+AVHIU: Response status code does not indicate success: 404 (Not Found).
+AVGOP: Response status code does not indicate success: 404 (Not Found).
+AXDX: 1,1648275000000001
+AVT: 51,96071425702813
+AVNW: 20,4711439759036
+AXTI: 2,2947004016064265
+AXNX: 70,3765
+AYLA: Response status code does not indicate success: 404 (Not Found).
+AWRE: 1,869367469879518
+AVDX: 9,585572857142843
+AVXL: 9,202500803212857
+AXSM: 107,97271526104421
+AXON: 658,6545499999997
+AVTE: 89,26107421875
+AVPT: 16,672265060240953
+AVO: 11,92600341365462
+AXGN: 15,05194959839358
+AZ: 7,856680522088354
+AYRO: 9,090185406698566
+BAFN: 13,800227620967746
+AZN: 72,40307469879521
+AY: 22,047779166666672
+AZPN: 253,41738631578943
+AVIR: 3,1979293172690753
+AZYO: Response status code does not indicate success: 404 (Not Found).
+BBBY: 9,16492361111111
+BANR: 65,93251927710844
+BATRA: 44,140491365461855
+AVPTW: 6,033346802325581
+BANF: 121,33302309236947
+BATRK: 41,04431827309237
+BAND: 15,943471285140557
+AYTU: 1,796770481927711
+AZTA: 36,79572791164659
+BBGI: 6,530335743801651
+BASE: 19,17920282608695
+BAOS: 2,7139325301204833
+BBCP: 6,673934738955822
+BBSI: 42,62369939759036
+BANX: 20,796045582329324
+BBQ: Response status code does not indicate success: 404 (Not Found).
+BBI: Response status code does not indicate success: 404 (Not Found).
+BBIO: 37,85591024096384
+BBLG: 4,843069879518072
+BBLGW: 43,88051724137932
+BBIG: 0,001319834710743799
