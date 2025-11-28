@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{DCFCCDA6-E2AA-4943-868F-359F51995318}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client", "Client\Client.csproj", "{914C51C6-5C8E-4903-8A2D-000A066D80DF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Задание 1", "Задание 1", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Задание 2", "Задание 2", "{963E154D-11A2-4A9F-82E5-7465A1755F73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAPI client", "WebAPI client\WebAPI client.csproj", "{4FEED712-9473-4F4A-83FB-FD7C5467A787}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind Data", "NorthWind Data\NorthWind Data.csproj", "{4DD94CEF-43C2-4918-881D-C8BE85747339}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi server", "WebApi server\WebApi server.csproj", "{AD664A33-F94F-4AA5-8F33-71E5E197F4A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCFCCDA6-E2AA-4943-868F-359F51995318}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCFCCDA6-E2AA-4943-868F-359F51995318}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCFCCDA6-E2AA-4943-868F-359F51995318}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCFCCDA6-E2AA-4943-868F-359F51995318}.Release|Any CPU.Build.0 = Release|Any CPU
+		{914C51C6-5C8E-4903-8A2D-000A066D80DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{914C51C6-5C8E-4903-8A2D-000A066D80DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{914C51C6-5C8E-4903-8A2D-000A066D80DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{914C51C6-5C8E-4903-8A2D-000A066D80DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FEED712-9473-4F4A-83FB-FD7C5467A787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FEED712-9473-4F4A-83FB-FD7C5467A787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FEED712-9473-4F4A-83FB-FD7C5467A787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FEED712-9473-4F4A-83FB-FD7C5467A787}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DD94CEF-43C2-4918-881D-C8BE85747339}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DD94CEF-43C2-4918-881D-C8BE85747339}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DD94CEF-43C2-4918-881D-C8BE85747339}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DD94CEF-43C2-4918-881D-C8BE85747339}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD664A33-F94F-4AA5-8F33-71E5E197F4A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD664A33-F94F-4AA5-8F33-71E5E197F4A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD664A33-F94F-4AA5-8F33-71E5E197F4A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD664A33-F94F-4AA5-8F33-71E5E197F4A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCFCCDA6-E2AA-4943-868F-359F51995318} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{914C51C6-5C8E-4903-8A2D-000A066D80DF} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{4FEED712-9473-4F4A-83FB-FD7C5467A787} = {963E154D-11A2-4A9F-82E5-7465A1755F73}
+		{4DD94CEF-43C2-4918-881D-C8BE85747339} = {963E154D-11A2-4A9F-82E5-7465A1755F73}
+		{AD664A33-F94F-4AA5-8F33-71E5E197F4A2} = {963E154D-11A2-4A9F-82E5-7465A1755F73}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5027587C-862C-4E20-9669-EC8792228AEE}
+	EndGlobalSection
+EndGlobal
