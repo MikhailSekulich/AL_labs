@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Лабораторная_работа_13.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Button
+                x:Name="CustomersBtn"
+                Text="Customers" 
+                SemanticProperties.Hint="Go to customers tab"
+                Clicked="CustomersBtn_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ProductsBtn"
+                Text="Products" 
+                SemanticProperties.Hint="Go to products tab"
+                Clicked="ProductsBtn_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="OrdersBtn"
+                Text="Orders" 
+                SemanticProperties.Hint="Go to orders tab"
+                Clicked="OrdersBtn_Clicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

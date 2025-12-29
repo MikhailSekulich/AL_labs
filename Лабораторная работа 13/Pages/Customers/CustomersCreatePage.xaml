@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Лабораторная_работа_13.Pages.Customers.CustomersCreatePage"
+             Title="CustomersCreatePage">
+    <VerticalStackLayout>
+        <Entry
+            x:Name="CustomersCreateLastNameEntry"
+            Placeholder="Фамилия"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"/>
+        <Entry
+            x:Name="CustomersCreateFirstNameEntry"
+            Placeholder="Имя"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"/>
+        <Entry
+            x:Name="CustomersCreateMiddleNameEntry"
+            Placeholder="Отчество"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"/>
+
+        <Button
+            x:Name="CustomersCreateSubmintBtn"
+            Text="Подтвердить" 
+            SemanticProperties.Hint="Create a new customer"
+            Clicked="CustomersCreateSubmintBtn_Clicked"
+            HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+</ContentPage>

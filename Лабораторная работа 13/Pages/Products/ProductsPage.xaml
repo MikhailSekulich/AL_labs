@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Лабораторная_работа_13.ProductsPage"
+             Title="ProductsPage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Button
+            x:Name="ProductsCreateBtn"
+            Text="Create" 
+            SemanticProperties.Hint="Create a new product"
+            Clicked="ProductsCreateBtn_Clicked"
+            HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+</ContentPage>
